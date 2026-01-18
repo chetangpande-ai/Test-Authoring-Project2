@@ -1,0 +1,12 @@
+langchain
+langchain_text_splitters
+langchain-community
+langchain-huggingface
+chromadb
+sentence-transformers
+transformers
+torch
+pydantic
+python-dotenv
+langchain-groq
+langchain-chroma

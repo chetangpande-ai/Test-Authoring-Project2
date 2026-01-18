@@ -1,0 +1,4 @@
+- Always validate HTTP status codes
+- Log request and response
+- Cover positive and negative scenarios
+- Use clear test method names
